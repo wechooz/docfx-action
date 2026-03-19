@@ -1,11 +1,11 @@
-FROM mcr.microsoft.com/dotnet/sdk:9.0-noble
+FROM mcr.microsoft.com/dotnet/sdk:10.0-noble
 
 RUN dotnet --version
 
 # Setting the path up to allow .NET tools
 ENV PATH="$PATH:/root/.dotnet/tools"
 
-RUN dotnet tool install --global docfx --version 2.78.3
+RUN dotnet tool install --global docfx --version 2.78.5
 
 # Just checking things
 RUN dotnet tool list --global
