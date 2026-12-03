@@ -19,7 +19,7 @@ jobs:
     steps:
     - uses: actions/checkout@v1
       name: Checkout code
-    - uses: wechooz/docfx-action@v10.0.0
+    - uses: wechooz/docfx-action@v11.0.0
       name: Build Documentation
       with:
         args: path/to/your/docfx.json
@@ -32,7 +32,7 @@ jobs:
 
 In general, to run `docfx <something>`, you can use:
 ```yaml
-    - uses: wechooz/docfx-action@v10.0.0
+    - uses: wechooz/docfx-action@v11.0.0
       with:
         args: <something>
 ```
